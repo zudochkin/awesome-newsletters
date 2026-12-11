@@ -481,6 +481,7 @@ Thanks to all [contributors](https://github.com/zudochkin/awesome-newsletters/gr
 - [Dev Interrupted](https://open.substack.com/users/89759436-dev-interrupted)
 - [Exaltitude Career Growth](https://www.exaltitude.io/newsletter)
 - [A Life Engineered](https://newsletter.alifeengineered.com/)
+- [DevBlast](https://devblast.co/). A daily email of developer jobs (backend, frontend, full stack, mobile, DevOps, data and game programming) read from company career pages, plus a monthly Developer Jobs Report. Company names and apply links are for paying members.
 
 ## Marketing
 
