@@ -436,6 +436,7 @@ Thanks to all [contributors](https://github.com/zudochkin/awesome-newsletters/gr
 - [The Human Loop](https://thehumanloop.nl). A Dutch-language newsletter on AI at work, with a weekly analysis and a hands-on playbook for entrepreneurs and managers.
 - [AI Pulse](https://aipulsetoday.com/newsletter). A free daily AI brief with the top stories, new models and their prices, AI security news and startup funding. [Archive](https://aipulsetoday.com/archive).
 - [The Silicon Report](https://www.thesiliconreport.com/newsletter). Semiconductor microarchitecture teardowns, enterprise GPU benchmarks, and Local LLM hardware analysis.
+- [What's brewing in AI](https://www.whatplugin.ai). A 5-minute weekly email on the AI models, tools and research that matter at work.
 
 ## Blockchain / Cryptocurrencies
 
