@@ -514,6 +514,7 @@ Thanks to all [contributors](https://github.com/zudochkin/awesome-newsletters/gr
 - [Generated.Company](https://generated.company). Unleash Your Entrepreneurial Potential with AI-Powered Company Ideas. 10 Company ideas every single week.
 - [Indie Hackers Newsletter](https://www.indiehackers.com/newsletter). The best news for founders, not consumers.
 - [PainPoint Daily](https://painpointdaily.com/). Free business and startup ideas, each traced to a real problem people posted on Reddit.
+- [Agents Finance](https://agentsfinance.io/#inicio-newsletter). Weekly real cases of AI agents in accounting, month-end close, treasury and ERPs, each with its source and evidence level.
 
 ## Awesome news
 
