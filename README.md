@@ -439,6 +439,7 @@ Thanks to all [contributors](https://github.com/zudochkin/awesome-newsletters/gr
 - [What's brewing in AI](https://www.whatplugin.ai). A 5-minute weekly email on the AI models, tools and research that matter at work.
 - [The AI Engineer](https://theaiengineer.substack.com). Weekly deep dives on production AI for AI/ML engineers: agents, inference, GPUs, retrieval and evals.
 - [Upcurrent](https://upcurrent.dev/). A free daily email at 7am in your time zone with the five fastest-rising AI repos, models and papers, plus optional alerts when an AI model gets cheaper or goes free.
+- [VibeToolRank Weekly](https://vibetoolrank.com/newsletter/). Weekly hands-on test results for AI coding tools (CLI agents, AI editors, app builders), with scores, timings and free-tier limits measured on the same tasks. [Archive](https://vibetoolrank.com/newsletter/archive/)
 
 ## Blockchain / Cryptocurrencies
 
