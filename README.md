@@ -450,6 +450,7 @@ Thanks to all [contributors](https://github.com/zudochkin/awesome-newsletters/gr
 - [Agent Stack Weekly](https://agentstackwatch.com/newsletter/). A free weekly email on AI agents: what shipped, what broke and what got cheaper, with hands-on tests and sourced pricing.
 - [Agent Cookbook](https://agentcookbook.dev/updates). A free weekly newsletter of real AI agent setups people made money with.
 - [AnyMesgs (听说了吗)](https://anymesgs.com/newsletter/). A Chinese-language newsletter that explains the week's AI news in plain terms.
+- [Agentique](https://agentique.ch). A weekly digest of AI news for developers, curated by an LLM pipeline that scores, categorizes and tags articles from 150+ sources.
 
 ## Blockchain / Cryptocurrencies
 
