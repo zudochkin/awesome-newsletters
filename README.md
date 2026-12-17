@@ -442,6 +442,7 @@ Thanks to all [contributors](https://github.com/zudochkin/awesome-newsletters/gr
 - [VibeToolRank Weekly](https://vibetoolrank.com/newsletter/). Weekly hands-on test results for AI coding tools (CLI agents, AI editors, app builders), with scores, timings and free-tier limits measured on the same tasks. [Archive](https://vibetoolrank.com/newsletter/archive/)
 - [The Plug Weekly](https://theplugweekly.com/). A free Monday email with five MCP servers from the official MCP Registry, scored on maintenance, security hygiene and adoption. [Archive](https://theplugweekly.com/archive/).
 - [Agentic Weekly](https://theagenticweekly.com/newsletter). A free weekly newsletter on new AI agent and coding tool releases, with an update, try or skip call and a source for each.
+- [Devtoolwatch](https://www.devtoolwatch.com/). A free weekly email that ranks AI developer tools by new GitHub stars and npm/PyPI download growth, with the source behind every number. [Archive](https://www.devtoolwatch.com/archive).
 
 ## Blockchain / Cryptocurrencies
 
