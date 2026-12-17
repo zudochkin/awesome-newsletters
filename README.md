@@ -489,7 +489,7 @@ Thanks to all [contributors](https://github.com/zudochkin/awesome-newsletters/gr
 - [The Content Odyssey](https://newsletter.mktodyssey.com/). Biweekly tried-and-tested content growth experiments.
 - [The Marketing Newsletter](http://themarketingnewsletter.org) - Ideas to help marketers and creators grow faster and work smarter
 - [Geekout Newsletter](https://geekout.mattnavarra.com/) - latest social media platform news, tips, tools, and new features
-- [The Content Engine](https://cbventuresco.substack.com) - free weekly newsletter on AI tools and content systems for solo builders, tested on real projects
+- [The Content Engine](https://cbventuresco.substack.com). Free weekly newsletter on AI tools and content systems for solo builders, tested on real projects.
 
 ## Business/Finance
 
