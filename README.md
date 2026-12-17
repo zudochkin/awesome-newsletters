@@ -524,6 +524,7 @@ Thanks to all [contributors](https://github.com/zudochkin/awesome-newsletters/gr
 - [Agents Finance](https://agentsfinance.io/#inicio-newsletter). Weekly real cases of AI agents in accounting, month-end close, treasury and ERPs, each with its source and evidence level.
 - [Payments Compass](https://payments.compassio.co). Weekly digest of what the major payments companies did: deals, launches, partnerships, regulation and SEC filings, one sourced line each. [Archive](https://payments.compassio.co/archive).
 - [Proof Report](https://proofofincome.beehiiv.com/subscribe). Weekly checks of AI business revenue claims, each labelled Verified, Claimed or Unverifiable with sources.
+- [The AI Till](https://theaitill.com/#signup). A free weekday email for UK small businesses and tradespeople: one practical AI tool per issue, what it costs and whether it's worth using. [Archive](https://theaitill.com/issues/).
 
 ## Awesome news
 
