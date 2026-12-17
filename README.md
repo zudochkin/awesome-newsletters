@@ -451,6 +451,7 @@ Thanks to all [contributors](https://github.com/zudochkin/awesome-newsletters/gr
 - [Agent Cookbook](https://agentcookbook.dev/updates). A free weekly newsletter of real AI agent setups people made money with.
 - [AnyMesgs (听说了吗)](https://anymesgs.com/newsletter/). A Chinese-language newsletter that explains the week's AI news in plain terms.
 - [Agentique](https://agentique.ch). A weekly digest of AI news for developers, curated by an LLM pipeline that scores, categorizes and tags articles from 150+ sources.
+- [Harshith's Newsletter](https://www.harshith.com/newsletter). Practical field notes from real AI consulting, training, workflow, and agent builds.
 
 ## Blockchain / Cryptocurrencies
 
