@@ -515,6 +515,7 @@ Thanks to all [contributors](https://github.com/zudochkin/awesome-newsletters/gr
 - [Indie Hackers Newsletter](https://www.indiehackers.com/newsletter). The best news for founders, not consumers.
 - [PainPoint Daily](https://painpointdaily.com/). Free business and startup ideas, each traced to a real problem people posted on Reddit.
 - [Agents Finance](https://agentsfinance.io/#inicio-newsletter). Weekly real cases of AI agents in accounting, month-end close, treasury and ERPs, each with its source and evidence level.
+- [Payments Compass](https://payments.compassio.co). Weekly digest of what the major payments companies did: deals, launches, partnerships, regulation and SEC filings, one sourced line each. [Archive](https://payments.compassio.co/archive).
 
 ## Awesome news
 
