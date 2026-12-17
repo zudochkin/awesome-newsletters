@@ -1,10 +1,10 @@
-A curated list of newsletters, awesome newsletters. [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome#readme)
+# Awesome Newsletters
 
-Inspired by the `awesome-*` trend on GitHub.
+A curated list of awesome email newsletters and digests — hand-picked, categorized, and maintained by the community. [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
-The goal is to build a categorized community-driven collection of very well-known resources.
+Covering software engineering, AI/ML, design, product, marketing, business, security, and more. Inspired by the [`awesome-*`](https://github.com/sindresorhus/awesome) movement on GitHub.
 
-Sharing, suggestions and contributions are always welcome! Please take a look at the [contribution guidelines](https://github.com/zudochkin/awesome-newsletters/blob/master/CONTRIBUTING.md) first.
+Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTING.md) first — suggestions, link updates, and new categories are all appreciated.
 
 Thanks to all [contributors](https://github.com/zudochkin/awesome-newsletters/graphs/contributors).
 
