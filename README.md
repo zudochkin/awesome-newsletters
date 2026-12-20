@@ -270,7 +270,7 @@ Thanks to all [contributors](https://github.com/zudochkin/awesome-newsletters/gr
 - [La semana PHP](https://www.lasemanaphp.com/). A weekly collection of news, tutorials and information in Spanish about PHP and its ecosystem: Laravel, Symfony, WordPress, Drupal, ... Manually selected by Jesús Amieiro.
 - [Bootsity Newsletter](https://bootsity.com/). A free one-in-two-weeks newsletter curating great articles, videos and news.
 - [PHP Annotated Monthly](https://info.jetbrains.com/PHP-Annotated-Subscription.html). A free monthly newsletter containing latest news from the PHP community and the most interesting PHP articles from around the web. [Archive](https://blog.jetbrains.com/phpstorm/category/php-annotated-monthly/)
-- [Witaj! Laravel PHP](https://laravel-php-en.witaj.org/). A free daily digest of the Laravel and PHP world: framework releases, ecosystem packages, RFCs and security advisories. Also available in [Polish](https://laravel-php.witaj.org/).
+- [Witaj! Laravel PHP](https://laravel-php-en.witaj.org/). A free daily digest of the Laravel and PHP world: framework releases, ecosystem packages, RFCs and security advisories. Also available in [Polish](https://laravel-php-en.witaj.org/).
 
 ### Python
 
@@ -482,6 +482,7 @@ Thanks to all [contributors](https://github.com/zudochkin/awesome-newsletters/gr
 - [Tech Byte Daily](https://tech-byte.dev) Free, No-fluff daily tech newsletter for senior software engineers
 - [devdigest](https://devdigest.io). A daily tech and AI news email shaped to your taste: your topics, your language, your days, and every vote changes your next issue. 160+ vetted sources, no ads, no sponsored stories.
 - [Trace](https://www.yourtrace.online/). The 10 tech and AI stories that matter each morning, picked from 100+ sources and summed up in a few lines each. Free. [Archive](https://www.yourtrace.online/brief).
+- [visionOS.fan](https://visionos.fan/). A weekly newsletter covering Apple Vision Pro and visionOS news, apps, developer tips, and open-source projects.
 
 ## Leadership
 
