@@ -521,6 +521,7 @@ Thanks to all [contributors](https://github.com/zudochkin/awesome-newsletters/gr
 
 ## Business/Finance
 
+- [AlgoEdge Insights](https://algoedgeinsights.beehiiv.com/). Quant and algorithmic trading research explained step by step, with Python code and honest backtests, including what fails. Several free issues a week, plus a paid Research Desk issue that tests one academic paper.
 - [The Pricing Newsletter](https://taprun.com/newsletter/). Q&As, lessons, and news articles to help startups and business owners understand how to implement pricing strategy.
 - [FBA monthly](https://www.fbamonthly.com/). FBA Monthly is an across-the-board summary of the month's most important news articles and blog posts regarding Amazon businesses. Only actual news, solutions, strategies, seller-to-seller tips and much more.
 - [Capital minded](https://capitalminded.com). Weekly intelligence brief on navigating the index fund age, understanding the economy, and hacking capitalism.
