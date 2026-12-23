@@ -477,6 +477,7 @@ Thanks to all [contributors](https://github.com/zudochkin/awesome-newsletters/gr
 - [Build Blockchain](https://www.buildblockchain.tech/newsletter). Blockchain tech without the bull— a weekly dose of blockchain reality with a heavy bias toward the technical.
 - [Gofun Daily EN](https://gofun-daily-en.beehiiv.com). Three essential Web3 gaming and AI stories, one on-chain data point, and an original take every morning in a five-minute read.
 - [The Bitcoin Act](https://thebitcoinact.xyz). Twice-weekly newsletter covering Bitcoin law, regulation and policy in the US and internationally.
+- [Kiwi News Weekly](https://news.kiwistand.com/newsletter). A free weekly email with the five most-upvoted Ethereum and Web3 stories on Kiwi News.
 
 ## Technology in General
 
