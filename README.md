@@ -499,6 +499,7 @@ Thanks to all [contributors](https://github.com/zudochkin/awesome-newsletters/gr
 - [Trace](https://www.yourtrace.online/). The 10 tech and AI stories that matter each morning, picked from 100+ sources and summed up in a few lines each. Free. [Archive](https://www.yourtrace.online/brief).
 - [visionOS.fan](https://visionos.fan/). A weekly newsletter covering Apple Vision Pro and visionOS news, apps, developer tips, and open-source projects.
 - [the gist by Lena Schaefer](https://lenaschaefer.me/gist). A short daily brief on AI, tech, fintech, VC and markets, sent every morning at 08:00 Berlin time.
+- [Techpresso](https://dupple.com/techpresso). A free daily newsletter covering AI and technology news in a five-minute read.
 
 ## Leadership
 
