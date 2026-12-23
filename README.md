@@ -508,6 +508,7 @@ Thanks to all [contributors](https://github.com/zudochkin/awesome-newsletters/gr
 - [Exaltitude Career Growth](https://www.exaltitude.io/newsletter)
 - [A Life Engineered](https://newsletter.alifeengineered.com/)
 - [RoleGig](https://rolegig.com). Weekly job lists by role and region for technical writers, product managers, QA engineers, AI engineers and developers.
+- [Nordic tech roles](https://hiring.marginnotes.me/nordic-tech/). A free weekly email of new tech job ads in the Nordics, collected from employer career pages. [Archive](https://buttondown.com/nordictechroles).
 
 ## Marketing
 
