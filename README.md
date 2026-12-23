@@ -469,6 +469,7 @@ Thanks to all [contributors](https://github.com/zudochkin/awesome-newsletters/gr
 - [DiamantAI](https://newsletter.diamant-ai.com/). Practical AI engineering and generative AI, including RAG, agents and LLM application patterns for builders.
 - [MAX Newsletter](https://maxainieuwsbrief.nl/). A weekly AI-curated briefing for Dutch B2B founders covering AI tools, research and business insights. (In Dutch.)
 - [Altern AI Newsletter](https://newsletter.altern.ai/). A newsletter on AI breakthroughs, announcements and trends, delivered to subscribers weekly.
+- [Creative AI News](https://www.creativeainews.com/). A weekly newsletter on AI tools and workflows for creators, covering image, video, audio, 3D and code.
 
 ## Blockchain / Cryptocurrencies
 
