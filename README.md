@@ -464,6 +464,7 @@ Thanks to all [contributors](https://github.com/zudochkin/awesome-newsletters/gr
 - [DiMing AI Daily](https://hi.superai.sbs/daily/). A Chinese-language daily AI briefing: model releases, price changes and tool updates, with sources and an editor's take. Free via RSS and email.
 - [Briefed](https://briefednewsletter.com/newsletters/ai-news). A free AI-written newsletter personalized to your interests, with source links and daily, every-two-days or weekly email delivery.
 - [AI Tools Radar Daily Brief](https://aitoolsradar.com/en/newsletter). Source-linked AI news, model releases and product updates, with a public issue archive.
+- [The Autonomous Edge](https://buttondown.com/TheAutonomousEdge). A weekly briefing on AI agents and enterprise automation, covering deployments, funding, security disclosures and adoption.
 
 ## Blockchain / Cryptocurrencies
 
