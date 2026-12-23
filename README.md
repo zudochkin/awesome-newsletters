@@ -467,6 +467,7 @@ Thanks to all [contributors](https://github.com/zudochkin/awesome-newsletters/gr
 - [The Autonomous Edge](https://buttondown.com/TheAutonomousEdge). A weekly briefing on AI agents and enterprise automation, covering deployments, funding, security disclosures and adoption.
 - [Brightray](https://brightray.ai/). A free daily AI briefing built around named researchers and engineers, with attributed sources and differing perspectives.
 - [DiamantAI](https://newsletter.diamant-ai.com/). Practical AI engineering and generative AI, including RAG, agents and LLM application patterns for builders.
+- [MAX Newsletter](https://maxainieuwsbrief.nl/). A weekly AI-curated briefing for Dutch B2B founders covering AI tools, research and business insights. (In Dutch.)
 
 ## Blockchain / Cryptocurrencies
 
