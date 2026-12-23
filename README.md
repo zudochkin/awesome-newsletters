@@ -399,6 +399,7 @@ Thanks to all [contributors](https://github.com/zudochkin/awesome-newsletters/gr
 - [Jobs Brief](https://jobsbrief.eu). Biweekly hand-curated senior cloud, DevOps, SRE, AI-infra jobs, remote in EU.
 - [DevOps Daily Newsletter](https://devops-daily.com/newsletters). A weekly Monday digest of new DevOps articles, interactive simulators, quizzes and tool comparisons.
 - [AI SRE Weekly](https://aisreweekly.com/). A weekly newsletter tracking what AI SRE vendors ship, charge and claim, with source links and practical context for on-call teams.
+- [On Call Brief](https://www.tellerstech.com/on-call-brief-news/). A weekly briefing for SREs and platform engineers covering CVEs worth patching, outages and postmortems, and breaking changes in cloud, Kubernetes, CI/CD and IaC.
 
 ### Cloud Development
 
