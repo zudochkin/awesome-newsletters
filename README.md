@@ -460,6 +460,7 @@ Thanks to all [contributors](https://github.com/zudochkin/awesome-newsletters/gr
 - [DevAI Semanal](https://devaisemanal.com). A weekly Spanish-language newsletter covering AI developer tools — Claude Code, Cursor, Copilot, MCP servers — curated and written by an automated pipeline using Claude API. [Archive](https://devaisemanal.com).
 
 - [DiMing AI Daily](https://hi.superai.sbs/daily/). A Chinese-language daily AI briefing: model releases, price changes and tool updates, with sources and an editor's take. Free via RSS and email.
+- [Briefed](https://briefednewsletter.com/newsletters/ai-news). A free AI-written newsletter personalized to your interests, with source links and daily, every-two-days or weekly email delivery.
 
 ## Blockchain / Cryptocurrencies
 
