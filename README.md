@@ -465,6 +465,7 @@ Thanks to all [contributors](https://github.com/zudochkin/awesome-newsletters/gr
 - [Briefed](https://briefednewsletter.com/newsletters/ai-news). A free AI-written newsletter personalized to your interests, with source links and daily, every-two-days or weekly email delivery.
 - [AI Tools Radar Daily Brief](https://aitoolsradar.com/en/newsletter). Source-linked AI news, model releases and product updates, with a public issue archive.
 - [The Autonomous Edge](https://buttondown.com/TheAutonomousEdge). A weekly briefing on AI agents and enterprise automation, covering deployments, funding, security disclosures and adoption.
+- [Brightray](https://brightray.ai/). A free daily AI briefing built around named researchers and engineers, with attributed sources and differing perspectives.
 
 ## Blockchain / Cryptocurrencies
 
