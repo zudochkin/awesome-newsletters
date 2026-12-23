@@ -470,6 +470,7 @@ Thanks to all [contributors](https://github.com/zudochkin/awesome-newsletters/gr
 - [MAX Newsletter](https://maxainieuwsbrief.nl/). A weekly AI-curated briefing for Dutch B2B founders covering AI tools, research and business insights. (In Dutch.)
 - [Altern AI Newsletter](https://newsletter.altern.ai/). A newsletter on AI breakthroughs, announcements and trends, delivered to subscribers weekly.
 - [Creative AI News](https://www.creativeainews.com/). A weekly newsletter on AI tools and workflows for creators, covering image, video, audio, 3D and code.
+- [7min.ai](https://7min.ai/newsletter). A daily AI news digest delivered by email, available in English and Brazilian Portuguese.
 
 ## Blockchain / Cryptocurrencies
 
