@@ -486,6 +486,7 @@ Thanks to all [contributors](https://github.com/zudochkin/awesome-newsletters/gr
 - [devdigest](https://devdigest.io). A daily tech and AI news email shaped to your taste: your topics, your language, your days, and every vote changes your next issue. 160+ vetted sources, no ads, no sponsored stories.
 - [Trace](https://www.yourtrace.online/). The 10 tech and AI stories that matter each morning, picked from 100+ sources and summed up in a few lines each. Free. [Archive](https://www.yourtrace.online/brief).
 - [visionOS.fan](https://visionos.fan/). A weekly newsletter covering Apple Vision Pro and visionOS news, apps, developer tips, and open-source projects.
+- [the gist by Lena Schaefer](https://lenaschaefer.me/gist). A short daily brief on AI, tech, fintech, VC and markets, sent every morning at 08:00 Berlin time.
 
 ## Leadership
 
