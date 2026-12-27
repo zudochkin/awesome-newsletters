@@ -557,6 +557,7 @@ Thanks to all [contributors](https://github.com/zudochkin/awesome-newsletters/gr
 - [Proof Report](https://proofofincome.beehiiv.com/subscribe). Weekly checks of AI business revenue claims, each labelled Verified, Claimed or Unverifiable with sources.
 - [The AI Till](https://theaitill.com/#signup). A free weekday email for UK small businesses and tradespeople: one practical AI tool per issue, what it costs and whether it's worth using. [Archive](https://theaitill.com/issues/).
 - [RoundSignal](https://getroundsignal.com/). A weekly newsletter listing freshly-funded startups scored for sales-fit, for people who sell services to newly-funded companies.
+- [Japan Ownership Ledger](https://buttondown.com/JapanOwnershipLedger). A free weekly digest, every Saturday, of Japan's 5% shareholder filings in plain English: who crossed 5%, who added or cut, and who says they may make proposals to management. [Archive](https://buttondown.com/JapanOwnershipLedger/archive/).
 
 ## Awesome news
 
