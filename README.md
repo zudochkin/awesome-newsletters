@@ -471,6 +471,7 @@ Thanks to all [contributors](https://github.com/zudochkin/awesome-newsletters/gr
 - [Altern AI Newsletter](https://newsletter.altern.ai/). A newsletter on AI breakthroughs, announcements and trends, delivered to subscribers weekly.
 - [Creative AI News](https://www.creativeainews.com/). A weekly newsletter on AI tools and workflows for creators, covering image, video, audio, 3D and code.
 - [7min.ai](https://7min.ai/newsletter). A daily AI news digest delivered by email, available in English and Brazilian Portuguese.
+- [AI Panics Daily Brief](https://aipanics.com/daily). A free daily email at 17:45 GST (13:45 UTC) with the AI Panic Score and the top AI industry stories of the day, each linked to its sources.
 
 ## Blockchain / Cryptocurrencies
 
