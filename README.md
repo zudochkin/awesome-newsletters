@@ -83,6 +83,7 @@ Thanks to all [contributors](https://github.com/zudochkin/awesome-newsletters/gr
 - [Unreadit/Frontend](https://unread.it/n/frontend/). Best frontend development news sourced from the best subreddits.
 - [UI Dev Newsletter](https://mentor.silvestar.codes/reads). A hand-curated list of articles, tutorials, opinions, and tools related to User Interface development.
 - [Frontend Snacks](https://frontendsnacks.dev/). Get weekly snacks - A code snippet to teach complex topics visually, latest frontend gossip/news and free career dev toolkit delivered fresh in your inbox.
+- [Newsletter PDF Downloader](https://neocortexai.in/newsletter-pdf-downloader) - Chrome extension to export Substack, Medium, Beehiiv, Ghost, and Patreon newsletters to clean PDF, Markdown, or JSON locally.
 
 ### General Web Development
 
